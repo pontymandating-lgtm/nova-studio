@@ -12,6 +12,10 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, EmailStr, Field
 
+# Chemins absolus (robuste quel que soit le répertoire de travail Render)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ASSETS_DIR = os.path.join(BASE_DIR, "assets")
+
 app = FastAPI(
     title="Nova Studio API",
     docs_url=None,          # pas de docs publiques en prod
@@ -29,7 +33,7 @@ class ContactMessage(BaseModel):
 
 @app.get("/")
 async def index():
-    return FileResponse("index.html")
+    return FileResponse(os.path.join(BASE_DIR, "index.html"))
 
 
 @app.get("/api/health")
@@ -51,7 +55,7 @@ async def contact(data: ContactMessage):
         raise HTTPException(500, str(e))
 
 
-app.mount("/assets", StaticFiles(directory="assets"), name="assets")
+app.mount("/assets", StaticFiles(directory=ASSETS_DIR), name="assets")
 
 if __name__ == "__main__":
     import uvicorn
