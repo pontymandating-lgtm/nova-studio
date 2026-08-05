@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Nova Studio — Site vitrine + API de contact.
 
-Serveur : uvicorn server:app --port 8086
+Serveur : uvicorn main:app --port 8086
 Déploiement : Render (voir render.yaml / Procfile)
 """
 import os
@@ -55,4 +55,4 @@ app.mount("/assets", StaticFiles(directory="assets"), name="assets")
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("server:app", host="0.0.0.0", port=8086, reload=False)
+    uvicorn.run("main:app", host="0.0.0.0", port=8086, reload=False)
