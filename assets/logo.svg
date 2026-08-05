@@ -5,7 +5,7 @@
       <stop offset="100%" stop-color="#1355B5"/>
     </linearGradient>
     <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E8843C"/>
+      <stop offset="0%" stop-color="#FFA45C"/>
       <stop offset="100%" stop-color="#C05E1E"/>
     </linearGradient>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
@@ -16,9 +16,10 @@
   <!-- Fond arrondi -->
   <rect x="16" y="16" width="480" height="480" rx="110" fill="#0A1520"/>
   <rect x="16" y="16" width="480" height="480" rx="110" fill="none" stroke="url(#g1)" stroke-width="3" opacity=".5"/>
-  <!-- Forme : double N entrelacés / flux -->
-  <path d="M120 360 L120 152 L264 360 L264 152" fill="none" stroke="url(#g1)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
-  <path d="M392 152 L392 360 L248 152 L248 360" fill="none" stroke="url(#g2)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+  <!-- Lettre N (Nova) — teal → bleu -->
+  <path d="M140 360 L140 152 L250 360 L250 152" fill="none" stroke="url(#g1)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <!-- Lettre S (Studio) — cuivre : vrai glyphe de S -->
+  <text x="352" y="358" font-family="'Sora','Segoe UI','Arial',sans-serif" font-size="275" font-weight="800" fill="url(#g2)" text-anchor="middle" filter="url(#glow)">S</text>
   <!-- Point accent -->
-  <circle cx="392" cy="120" r="14" fill="#2DD4BF"/>
+  <circle cx="398" cy="118" r="14" fill="#2DD4BF"/>
 </svg>

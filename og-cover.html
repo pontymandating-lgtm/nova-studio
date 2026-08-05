@@ -16,9 +16,9 @@
       mask-image:radial-gradient(ellipse 80% 75% at 50% 45%, black, transparent 80%); }
   .content { position:relative; z-index:2; height:100%; display:flex; flex-direction:column; justify-content:center; padding:0 80px; }
   .logo-row { display:flex; align-items:center; gap:20px; margin-bottom:36px; }
-  .logo-box { width:74px; height:74px; border-radius:18px; background:linear-gradient(135deg,#2DD4BF,#1355B5);
-              display:flex; align-items:center; justify-content:center; font-size:34px; font-weight:800; color:#04121F;
-              box-shadow:0 10px 30px rgba(45,212,191,.3); }
+  .logo-box { width:74px; height:74px; border-radius:18px; display:flex; align-items:center; justify-content:center;
+              box-shadow:0 10px 30px rgba(45,212,191,.3); overflow:hidden; }
+  .logo-box img { width:100%; height:100%; object-fit:cover; }
   .logo-text { font-size:40px; font-weight:800; color:#EAF1F8; letter-spacing:1px; }
   .logo-text em { font-style:normal; color:#2DD4BF; }
   h1 { font-size:64px; font-weight:800; color:#fff; line-height:1.12; letter-spacing:-1.5px; max-width:900px; }
@@ -33,7 +33,7 @@
   <div class="grid"></div>
   <div class="content">
     <div class="logo-row">
-      <div class="logo-box">NN</div>
+      <div class="logo-box"><img src="assets/logo.svg" alt="Nova Studio"></div>
       <div class="logo-text">Nova<em>Studio</em></div>
     </div>
     <h1>Des solutions digitales<br>qui font <span class="grad">grandir</span> votre activité</h1>
